@@ -1,0 +1,3 @@
+--Para ejucutar el proyecto--
+mvn compile
+java -cp "target/classes" vallegrande.edu.pe.crudestudiante.view.EstudianteView
